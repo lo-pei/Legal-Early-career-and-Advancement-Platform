@@ -13,6 +13,7 @@
 ![Anti-patterns](https://img.shields.io/badge/impeccable-0%20found-2ea44f)
 ![Skill](https://img.shields.io/badge/taste--skill-achromatic--ledger-8b5cf6)
 ![Font](https://img.shields.io/badge/Font-Noto%20Sans%20SC%20%2B%20IBM%20Plex%20Mono-0078D4)
+![License](https://img.shields.io/badge/license-%E4%B8%93%E6%9C%89%E8%AE%B8%E5%8F%AF-red)
 
 [项目概览](#1-项目概览) · [信息架构](#2-信息架构) · [设计方向](#3-设计方向) · [设计系统](#4-设计系统) · [关键交互](#5-关键交互) · [快速开始](#6-快速开始) · [质量保障](#7-质量保障) · [目录结构](#8-目录结构) · [原型状态](#9-原型状态) · [已知不足](#10-已知不足) · [文档导航](#11-文档导航) · [下一步](#12-下一步)
 
@@ -335,6 +336,12 @@ npx impeccable detect http://localhost:8000/index.html --json
 接手时先读 [`design/DESIGN.md`](design/DESIGN.md) §9，那里列的是**这套设计自己承认的短板**，不是待办清单的美化版。
 
 > 本项目是产品设计原型，**不构成任何法律意见**，也不代替学校或主办方的正式通知。
+
+---
+
+## 13. 许可与版权
+
+本项目采用《LEAP 法律职业早期发展与进阶平台专有许可协议》v1.0，全文见 [LICENSE](LICENSE)：公开可读不等于开源，仅限非商业的学习、研究与评估；复制、修改、分发、商用、平台运营、设计授权及模型训练等均须取得版权人事先书面授权（[@lo-pei](https://github.com/lo-pei)）。示例数据均为虚构，不构成法律意见，也不代替学校或主办方的正式通知。
 
 ---
 
